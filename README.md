@@ -1,4 +1,3 @@
-# devilica.github.io
 Privacy Policy – My Perfect Party
 
 Effective Date: July 22, 2026
